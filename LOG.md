@@ -32,3 +32,6 @@
 - Updated and refined the Bill of Materials (BOM).
 - Updated the project README and development journal.
 - Captured screenshots of the schematic and PCB layout for project documentation.
+
+## 6/12/2026 (~30 minutes)
+- Updated readme and BOM files.

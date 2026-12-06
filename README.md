@@ -1,6 +1,6 @@
 # Metronome Clock for Musicians
 
-![Metronome Clock](assets/render front.png)
+![Metronome Clock](assets/render_front.png)
 
 A pocket-sized digital metronome powered by the **ATtiny412**, featuring a 1.3-inch monochrome OLED display and simple physical controls.
 
@@ -27,16 +27,19 @@ A pocket-sized digital metronome powered by the **ATtiny412**, featuring a 1.3-i
 | Sound           | 1× Piezoelectric Buzzer      |
 | Power           | 2× AAA Batteries             |
 | Programming     | UPDI                         |
+[BOM csv](8-pin_grant_BOM.csv)
 
 ## Gallery
 
 ### Schematics
 
 ![Schematic](assets/Schematic.png)
+[Schematic file](8-pin_grant.kicad_sch)
 
 ### PCB Design
 
 ![PCB Layout](assets/PCB.png)
+[Schematic file](8-pin_grant.kicad_pcb)
 
 ## Firmware
 
