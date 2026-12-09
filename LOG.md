@@ -8,6 +8,7 @@
 - Added a power indicator LED.
 - Connected the microcontroller GPIO pins to an 8-pin connector (01x08).
 - Added a safety resistor to the UPDI programming interface.
+![attiny412](./assets/attiny.png)
 
 ## 16 Nov 2026 (~3 hours)
 
@@ -19,6 +20,8 @@
 - Routed PCB traces using a two-layer layout.
 - Ran and passed the Design Rule Check (DRC).
 - Added decorative elements to the PCB layout.
+![buzzer](./assets/buzzer.png)
+![footprint assignment](./assets/footprint%20asssignment.png)
 
 ## 17 Nov 2026 (~5 hours)
 
@@ -26,6 +29,7 @@
 - Replaced the initial LED-based display with a 1.3-inch OLED screen.
 - Changed the power supply from a coin-cell battery to two AAA batteries.
 - Generated the initial Bill of Materials (BOM).
+![new schematic](./assets/new%20schematic.png)
 
 ## 20 Nov 2026 (~1 hour)
 
@@ -35,3 +39,4 @@
 
 ## 6/12/2026 (~30 minutes)
 - Updated readme and BOM files.
+![BOM files](./assets/bom.png)

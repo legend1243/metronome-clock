@@ -4,6 +4,16 @@
 
 A pocket-sized digital metronome powered by the **ATtiny412**, featuring a 1.3-inch monochrome OLED display and simple physical controls.
 
+This project was suggested by the random project idea generator from the program page.
+
+Since my old metrotuner was broken, I decided to try out this project.
+
+So I launched Kicad and started working.
+
+The goal of this project is to create a simple, portable, and easy-to-use metronome for musicians. It provides both visual and audible feedback, allowing users to follow the tempo through OLED display and piezoelectric buzzer.
+
+I wanted to build something practical while exploring PCB design. This project also gave me an opportunity to work with ATtiny412.
+
 ---
 
 ## Features
